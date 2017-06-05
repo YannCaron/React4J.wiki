@@ -56,7 +56,7 @@ b.setValue(8);
 System.out.println("Sum = " + sum.getValue()); // Sum = 15
 ```
 
-If you do not have Java 8, find the Java 6 code source [here](https://bitbucket.org/yann_caron/react4j/src/260d9a8ef99d6b9ae8f7ff2669ed3c44324583f9/test/fr/cyann/react/VarOperationTest.java?at=default#cl-65) !
+If you do not have Java 8, find the Java 6 code source [here](https://github.com/YannCaron/React4J/blob/f742289393823282ebc4c1d8e55ff8c107268f4a/test/fr/cyann/react/VarOperationTest.java#L65) !
 
 In this example **a**, **b** and **sum** are some state centered reacts. If **a** and **b** are changed **sum** value is automatically updated.
 The sum of the operands **a** and **b** is always verifiable, even if any of its operands have changed after its statement.
@@ -111,7 +111,7 @@ State or Var can be read every time in program with a getValue method.
 
 Signals does not have continued value. A value is just transmeted when the event is emmited.
 
-![FRP - var](https://bitbucket.org/yann_caron/react4j/downloads/React4J%20-%20signal.png)
+![FRP - var](https://github.com/YannCaron/React4J/wiki/React4J%20-%20signal.png)
 
 A mecanism in reactive programming framework give the possibility to obtain Variable from signal easily.
 We just need to specify the initial state of the var `Var<Integer> x = MouseReact.positionX().toVar(0)` and React4J is in charge of maintaint the value up to date according the signal emissions.
@@ -148,7 +148,7 @@ label1.setText(mouseAndTime);
 ```
 That's it, with a small handful of lines of code ! In fact, only one line, remember, method call are chained !
 
-**Important** : If you do not have Java 8, find the Java 6 code source [here](https://bitbucket.org/yann_caron/react4j/src/260d9a8ef99d6b9ae8f7ff2669ed3c44324583f9/demo/fr/cyann/reactdemo/ReactDemo1.java?at=default#cl-68) !
+**Important** : If you do not have Java 8, find the Java 6 code source [here](https://github.com/YannCaron/React4J/blob/f742289393823282ebc4c1d8e55ff8c107268f4a/demo/fr/cyann/reactdemo/ReactDemo1.java#L68) !
 
 We can dilute this source code to understand :
 ```java
@@ -170,7 +170,7 @@ label1.setText(allTogether); // allTogether dump emitions to the label text
 
 This is our reactive RLabel in action (updated on each mouse event; button or movement) :
 
-![RLabel and merged mouse react](https://bitbucket.org/yann_caron/react4j/downloads/Demo1.png)
+![RLabel and merged mouse react](https://github.com/YannCaron/React4J/wiki/Demo1.png)
 
 # Combination framework #
 
@@ -178,7 +178,7 @@ As **React4J** is based on functional monadic idea (the source of combination fr
 
 This is an illustration of differents combinations methods available in **React4J** :
 
-![functions of React4J](https://bitbucket.org/yann_caron/react4j/downloads/React4J%20-%20functions.png)
+![functions of React4J](https://github.com/YannCaron/React4J/wiki/React4J%20-%20functions.png)
 
 Legend :
 
@@ -213,14 +213,14 @@ An interesting fact with reactive programming is the ability to combine signals 
 ## Demo ##
 FRP will bring a great innovation in the **GUI frameworks** and web clients programming as well as in the field of **video games** development ! **I am actually minding about robotic applications of FRP to describe the Robot behaviours in case of its sensors events.**
 
-Try react4j animation demo : [Download demo jar](https://bitbucket.org/yann_caron/react4j/downloads/React4J.jar)
+Try react4j animation demo : [Download demo jar](https://github.com/YannCaron/React4J/wiki/React4J.jar)
 
 Launch it with : `java -jar React4J.jar`
 
 This demo demonstrate the react4j capabilities in the field game developpment. Every sprite is driven by reactions and has its own reactions like exit of display and colisions.
 The concern of the programer become to describe what to do in case of some reactions. Everything else is managed by **React4J**
 
-![Live demo](https://bitbucket.org/yann_caron/react4j/downloads/Demo3.png)
+![Live demo](https://github.com/YannCaron/React4J/wiki/Demo3.png)
 
 Youtube : [Youtube live demo](https://www.youtube.com/watch?v=0VGU9qcjnbM)
 
