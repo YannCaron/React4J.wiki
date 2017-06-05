@@ -105,7 +105,7 @@ The previous example show of to bring a device signal and compute it in a string
 In React4J, Var are time varying states. They have a continued state in time (and so a value a t0, e.g. an initial value). That's why we declared it `Var<Integer> a = new Var<>(0)`.
 State or Var can be read every time in program with a getValue method.
 
-![FRP - var](https://bitbucket.org/yann_caron/react4j/downloads/React4J%20-%20variable.png)
+![FRP - var](https://github.com/YannCaron/React4J/wiki/React4J%20-%20variable.png)
 
 ## Signals
 
